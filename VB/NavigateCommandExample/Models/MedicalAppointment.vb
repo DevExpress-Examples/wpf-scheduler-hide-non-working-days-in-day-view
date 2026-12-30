@@ -2,6 +2,10 @@ Namespace SchedulerDragDropExample
 
     Public Class MedicalAppointment
 
+        ' The Scheduler uses the default constructor to create a source object for a new appointment.
+        Public Sub New()
+        End Sub
+
         Friend Sub New(ByVal startTime As Date, ByVal endTime As Date, ByVal doctorId As Integer, ByVal paymentStateId As Integer, ByVal location As String, ByVal patientName As String, ByVal note As String, ByVal firstVisit As Boolean)
             Me.StartTime = startTime
             Me.EndTime = endTime
