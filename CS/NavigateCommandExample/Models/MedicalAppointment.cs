@@ -2,6 +2,9 @@
 
 namespace SchedulerDragDropExample {
     public class MedicalAppointment {
+        // The Scheduler uses the default constructor to create a source object for a new appointment.
+        public MedicalAppointment() { }
+
         internal MedicalAppointment(DateTime startTime, DateTime endTime, int doctorId, int paymentStateId, string location, string patientName, string note, bool firstVisit) {
             StartTime = startTime;
             EndTime = endTime;
